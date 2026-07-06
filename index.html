@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HVAC Pro — Field Calculators for HVAC&amp;R Technicians</title>
+<meta name="description" content="HVAC Pro is the offline field toolkit for HVAC&amp;R technicians: 14 calculators, duct sizing, P-T charts, commissioning reports and GST quotes. Built for Australian standards.">
+<link rel="icon" href="icon.png">
+<style>
+:root{--navy:#080F1C;--navy2:#0e1a33;--card:#122038;--cyan:#2DD4E0;--white:#F0F6FF;--muted:#8AA0B8;--line:#1c2c47}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans',system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--navy);color:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--cyan);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+header{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:14px;padding:18px 0}
+.nav img{width:40px;height:40px;border-radius:10px}
+.nav .brand{font-weight:700;font-size:1.15rem}
+.nav .spacer{flex:1}
+.nav a{color:var(--muted);font-size:.95rem}
+.hero{display:flex;gap:40px;align-items:center;flex-wrap:wrap;padding:56px 0 64px}
+.hero .copy{flex:1;min-width:280px}
+.hero img.icon{width:132px;height:132px;border-radius:28px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+h1{font-size:2.5rem;line-height:1.15;letter-spacing:-.02em;margin-bottom:14px}
+h1 span{color:var(--cyan)}
+.tag{color:var(--muted);font-size:1.15rem;margin-bottom:28px;max-width:520px}
+.badges{display:flex;gap:12px;flex-wrap:wrap}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);color:var(--white);padding:10px 16px;border-radius:12px;font-size:.9rem;font-weight:500}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font-size:1.5rem;margin-bottom:24px;letter-spacing:-.01em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.feat h3{color:var(--cyan);font-size:1.05rem;margin-bottom:6px}
+.feat p{color:var(--muted);font-size:.92rem}
+.fbanner{width:100%;border-radius:16px;border:1px solid var(--line);margin:8px 0 0;display:block}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:.9rem}
+footer a{margin-right:18px}
+.disclaimer{color:var(--muted);font-size:.85rem;margin-top:14px;max-width:720px}
+@media(max-width:600px){h1{font-size:2rem}.hero{padding:36px 0 44px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <img src="icon.png" alt="HVAC Pro icon">
+    <span class="brand">HVAC Pro</span>
+    <span class="spacer"></span>
+    <a href="support/">Support</a>
+    <a href="privacy/">Privacy</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="copy">
+      <h1>The field toolkit for <span>HVAC&amp;R technicians</span></h1>
+      <p class="tag">14 calculators, duct sizing, P-T charts, commissioning reports and GST quotes — all working fully offline on site. Built for Australian standards.</p>
+      <div class="badges">
+        <span class="badge">🔌 Works 100% offline</span>
+        <span class="badge">🇦🇺 AU standards</span>
+        <span class="badge">⚡ SI ⇄ US toggle</span>
+      </div>
+    </div>
+    <img class="icon" src="icon.png" alt="HVAC Pro app icon">
+  </div>
+  <img class="fbanner" src="feature.png" alt="HVAC Pro — Field Calculators">
+</main>
+
+<section class="wrap">
+  <h2>Everything on one screen</h2>
+  <div class="grid">
+    <div class="feat"><h3>Heat Load / BTU</h3><p>Room-based cooling &amp; heating load, BTU/hr, tons and unit suggestion.</p></div>
+    <div class="feat"><h3>Superheat &amp; Subcooling</h3><p>With target superheat and Delta-T diagnostics.</p></div>
+    <div class="feat"><h3>P-T Charts</h3><p>R-32, R-410A, R-134a and R-454B refrigerants.</p></div>
+    <div class="feat"><h3>Duct Sizing</h3><p>Circular, rectangular, flat-oval &amp; flex with AIRAH DA19 derating.</p></div>
+    <div class="feat"><h3>Refrigerant Pipe &amp; Grille</h3><p>Pipe sizing plus grille &amp; diffuser selection.</p></div>
+    <div class="feat"><h3>Electrical &amp; Condensate</h3><p>MCB / cable sizing, condensate drain sizing, NC noise rating.</p></div>
+    <div class="feat"><h3>Climate Zone Lookup</h3><p>Australian postcode → BCA climate zone.</p></div>
+    <div class="feat"><h3>Commissioning Reports</h3><p>Save, attach site photos, and share as a PDF.</p></div>
+    <div class="feat"><h3>GST Quote Builder</h3><p>Build quotes with GST, right on site.</p></div>
+    <div class="feat"><h3>Unit Converter</h3><p>10 HVAC categories — temperature, pressure, airflow &amp; more.</p></div>
+    <div class="feat"><h3>Psychrometrics</h3><p>Full psychrometric calculations in the field.</p></div>
+    <div class="feat"><h3>Fully Offline</h3><p>Every tool and report runs with no signal required.</p></div>
+  </div>
+  <p class="disclaimer">Calculators are field estimates referencing AIRAH DA19, AS 1668.2, NCC Section J and AS/NZS 3000. Always verify against manufacturer data and current standards. Electrical work requires a licensed electrician.</p>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="support/">Support</a>
+    <a href="privacy/">Privacy Policy</a>
+    <a href="mailto:ynnossence@gmail.com">Contact</a>
+    <p style="margin-top:14px">© 2026 HVAC Pro. Made in Australia.</p>
+  </div>
+</footer>
+</body>
+</html>
